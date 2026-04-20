@@ -1,0 +1,7 @@
+{
+	"type": "module",
+	"dependencies": {
+		"@supabase/supabase-js": "^2.104.0",
+		"openai": "^6.34.0"
+	}
+}
